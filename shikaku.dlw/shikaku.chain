@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 1280
 slug  : shikaku
-seal  : 3be863cd50a014fd60d26ae95b62a7d760a17c876d44b2da51fdc4d76727148b
-prev  : 398d266f47cafee60106d6842083c2442c62f6030c950ff2f698bc1c78558d72
-link  : f3102a225eee9e07ed8514fe5c7c908e5bebe43937f52039de148802286d2e98
-head  : eff4338d5feb1c1a3d8b51b42f6042e41cc2c47f908ed6e326673243b18a5461
+seal  : 487ee1252e6b5e82f2e5077a21a406db5786f46b0131a88e631dadba1ea810d7
+prev  : fed184cc4c4fb0a96ede9c989eed7c8cf38465df3bfc7af8decb0d35808ce47b
+link  : 91d53d22efa39c3b3e1b8b937738d592efa4e624d4e1167f19d9c902b1d7d2c6
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
